@@ -1,0 +1,51 @@
+==========================================
+Soapy SDR plugin for Red Pitaya
+==========================================
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/SoapySDR/images/soapy_sdr_logo.png
+
+The Soapy Red Pitaya project provides a plugin module to use the `Red Pitaya`_ device within the SoapySDR API and software that supports SoapySDR.
+
+.. _`Red Pitaya`: http://redpitaya.com/
+
+.. contents:: SoapyRedPitaya table of contents
+
+^^^^^^^^^^^^^^^^^^^^^^^
+Installers
+^^^^^^^^^^^^^^^^^^^^^^^
+
+Pre-built installers for various systems are available through the Pothos SDR environment.
+
+* https://github.com/pothosware/pothos/wiki/Downloads
+
+^^^^^^^^^^^^^^^^^^^^^^^
+Dependencies
+^^^^^^^^^^^^^^^^^^^^^^^
+
+* Install SoapySDR: https://github.com/pothosware/SoapySDR/wiki
+
+^^^^^^^^^^^^^^^^^^^^^^^
+Building Soapy Red Pitaya
+^^^^^^^^^^^^^^^^^^^^^^^
+
+The CMake build system will locate SoapySDR development files on your system.
+The plugin module will be built and installed into the SoapySDR modules directories.
+
+::
+
+    git clone https://github.com/pothosware/SoapyRedPitaya.git
+    cd SoapyRedPitaya
+    mkdir build
+    cd build
+    cmake ..
+    make
+    sudo make install
+
+^^^^^^^^^^^^^^^^^^^^^^^
+Probing Soapy Red Pitaya
+^^^^^^^^^^^^^^^^^^^^^^^
+
+::
+
+  SoapySDRUtil --probe="driver=redpitaya"
+
