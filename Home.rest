@@ -47,5 +47,5 @@ Probing Soapy Red Pitaya
 
 ::
 
-  SoapySDRUtil --probe="driver=redpitaya"
+  SoapySDRUtil --probe="driver=redpitaya, addr=192.168.1.100"
 
